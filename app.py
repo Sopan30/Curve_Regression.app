@@ -5,9 +5,9 @@ import matplotlib.pyplot as plt
 from scipy import interpolate
 from io import BytesIO
 
-st.set_page_config(page_title="Pump Curve Interpolation", layout="wide")
+st.set_page_config(page_title="Curve Interpolation", layout="wide")
 
-st.title("Pump Curve Interpolation Tool")
+st.title("Curve Interpolation Tool")
 
 uploaded_file = st.file_uploader(
     "Upload Excel File",
