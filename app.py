@@ -17,7 +17,7 @@ uploaded_file = st.file_uploader(
 numofpoints = st.number_input(
     "Number of Interpolation Points",
     min_value=3,
-    value=10,
+    value=20,
     step=1
 )
 
